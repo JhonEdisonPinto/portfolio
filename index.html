@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jhon Edison Pinto · AI Developer Engineer</title>
+<meta name="description" content="Portafolio de Jhon Edison Pinto, AI Developer Engineer: backend y frontend, agentes de IA agénticos, grafos de conocimiento con Neo4j y bases de datos en Colombia.">
+<meta name="theme-color" content="#12091F">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='26' fill='%23B794FF'/><text x='50' y='67' font-size='48' font-weight='800' text-anchor='middle' font-family='sans-serif' fill='%2312091F'>JP</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<p class="mono top-hint" data-i18n="top.hint">↳ el fondo de toda la página reacciona: mueve el mouse o toca</p>
+
+<header class="nav" id="inicio">
+  <a class="brand" href="#inicio">
+    <span class="brand-mark">JP</span>
+    <span>Jhon Edison Pinto</span>
+  </a>
+  <nav data-i18n-aria-label="nav.label" aria-label="Principal">
+    <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+    <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+    <a href="#trayectoria" data-i18n="nav.path">Trayectoria</a>
+    <button type="button" class="lang mono" id="lang" aria-label="Switch to English" lang="en">EN</button>
+    <a href="#contacto" class="nav-cta" data-i18n="nav.contact">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="mono status"><span class="dot"></span><span data-i18n="hero.status">Medellín, Colombia · Abierto a oportunidades</span></p>
+    <h1 data-i18n="hero.h1">Hola, soy<br><em>Jhon Edison.</em></h1>
+    <p class="lead" data-i18n="hero.lead">AI Developer Engineer: construyo backend y frontend, agentes de IA agénticos y grafos de conocimiento con Neo4j y Cypher. Aquí está lo que he construido y los premios que me ha dado.</p>
+    <div class="row">
+      <a class="btn btn-pop" href="#proyectos"><span data-i18n="hero.cta">Ver mis proyectos</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-ghost" href="https://github.com/JhonEdisonPinto" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="mono hint" data-i18n="hero.hint">↓ desliza para conocerme</p>
+  </div>
+
+  <div class="hero-card">
+    <div class="badge" aria-hidden="true">
+      <svg class="spin" viewBox="0 0 120 120" width="124" height="124">
+        <defs><path id="circulo" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+        <circle cx="60" cy="60" r="59" fill="var(--pop)"/>
+        <text font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="500" letter-spacing="2.2" fill="#12091F"><textPath href="#circulo" data-i18n="hero.badge">GRAFOS · APIS · AGENTES · IA ·</textPath></text>
+      </svg>
+      <svg class="badge-arrow" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#12091F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+    </div>
+    <figure class="window">
+      <div class="window-bar">
+        <span class="wdot"></span><span class="wdot a"></span><span class="wdot p"></span>
+        <span class="mono muted">sobre-mi.ts</span>
+      </div>
+      <pre class="code mono" data-i18n="hero.code"><span class="muted">// quién está detrás del código</span>
+<span class="a">const</span> yo = {
+  nombre: <span class="s">"Jhon Edison Pinto"</span>,
+  rol: <span class="s">"AI Developer Engineer"</span>,
+  base: <span class="s">"Medellín, Colombia"</span>,
+  stack: [<span class="s">"Python"</span>, <span class="s">"TypeScript"</span>],
+  grafos: <span class="s">"Neo4j · Cypher"</span>,
+  grado: <span class="s">"UNAL · 2027"</span>,
+  premios: <span class="a">2</span>,
+};<span class="cur"></span></pre>
+    </figure>
+  </div>
+</section>
+
+<!-- STACK -->
+<div class="stack">
+  <div class="stack-in mono">
+    <span class="a" data-i18n="stack.label">mi stack →</span>
+    <span>Python</span><span>TypeScript</span><span>FastAPI</span><span>Next.js</span><span>Neo4j · Cypher</span><span>PostgreSQL</span><span>LangGraph</span>
+  </div>
+</div>
+
+<!-- SOBRE MÍ -->
+<section id="sobre-mi" class="panel light">
+  <div class="panel-in about">
+    <div class="about-photo">
+      <img src="assets/foto-perfil.jpg" data-i18n-alt="about.alt" alt="Retrato de Jhon Edison Pinto sonriendo, con gafas y camisa blanca, en un jardín" width="461" height="1024" loading="lazy">
+      <div class="sticker"><strong>2×</strong><span data-i18n="about.sticker">2.º puesto en<br>hackathones</span></div>
+    </div>
+    <div class="about-text">
+      <p class="mono kicker" data-i18n="about.kicker">01 / Sobre mí</p>
+      <h2 data-i18n="about.h2">Me gusta convertir problemas reales en sistemas que <em>razonan.</em></h2>
+      <p data-i18n="about.p1">Estudio Ingeniería de Sistemas en la Universidad Nacional de Colombia, sede Medellín, y me gradúo en 2027. Tengo mentalidad de crecimiento: quiero seguir mejorando tanto en lo técnico como en lo personal. Trabajo en equipo, me comunico bien y aprendo rápido cuando aparece una tecnología nueva.</p>
+      <p data-i18n="about.p2">En ReshapeX soy AI Developer Engineer: trabajo en backend y frontend, construyo agentes de IA agénticos y he hecho ingeniería inversa, APIs y paquetes. El RAG pasó a ser parte de mi base de conocimientos, y hoy me enfoco más en crear grafos, escribir consultas Cypher en Neo4j Aura y diseñar bases de datos. También escribo como coautor en ReshapeX Engineering.</p>
+      <blockquote data-i18n="about.quote">«Hacer todo con excelencia y la mejor actitud posible: la calidad y la positividad marcan la diferencia.»</blockquote>
+      <div class="facts">
+        <div><span class="mono" data-i18n="about.f1k">ENFOQUE</span><b data-i18n="about.f1v">Agentes de IA, back y front</b></div>
+        <div><span class="mono" data-i18n="about.f2k">FORMACIÓN</span><b data-i18n="about.f2v">Ingeniería de Sistemas, UNAL Medellín (2027)</b></div>
+        <div><span class="mono" data-i18n="about.f3k">AHORA</span><b data-i18n="about.f3v">Neo4j Aura, bases de datos y Google Cloud</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="panel-in">
+    <div class="gh" id="gh">
+      <div class="gh-head">
+        <div><h3 data-i18n="gh.title">Mi actividad en GitHub</h3> <span class="mono">@JhonEdisonPinto</span></div>
+        <a href="https://github.com/JhonEdisonPinto" target="_blank" rel="noopener" data-i18n="gh.profile">Ver perfil completo →</a>
+      </div>
+      <div class="gh-scroll"><div class="gh-grid" id="ghGrid" role="img" data-i18n-aria-label="gh.aria" aria-label="Mapa de contribuciones del último año"></div></div>
+      <div class="gh-foot">
+        <span id="ghTotal">…</span>
+        <span class="legend"><span data-i18n="gh.less">Menos</span> <i style="background:#ECE5FB"></i><i style="background:#CDB8F8"></i><i style="background:#A987F2"></i><i style="background:#7C4DFF"></i><i style="background:#4A1FB8"></i> <span data-i18n="gh.more">Más</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FUERA DEL CÓDIGO -->
+<section id="personal" class="section">
+  <div class="head col">
+    <p class="mono kicker" data-i18n="life.kicker">02 / Fuera del código</p>
+    <h2 class="big" data-i18n="life.h2">Más allá del <em>teclado</em></h2>
+    <p class="life-intro" data-i18n="life.intro">Pasar el día sentado no es plan. Esto es lo que me mantiene en movimiento, con energía y con los pies en la tierra.</p>
+  </div>
+  <div class="hobbies">
+    <article class="hob pizza">
+      <svg class="hob-ico" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21 3.5 5.5a20 20 0 0 1 17 0z"/><circle cx="9.5" cy="9" r="1.1"/><circle cx="14.5" cy="9.5" r="1.1"/><circle cx="12" cy="14" r="1.1"/></svg>
+      <span class="tag-dark mono" data-i18n="life.pizza.tag">OPINIÓN IMPOPULAR</span>
+      <h3 data-i18n="life.pizza.h3">Pizza con piña. Sí.</h3>
+      <p data-i18n="life.pizza.p">Sin debate: va en mi pizza y no pienso pedir disculpas.</p>
+    </article>
+    <article class="hob">
+      <svg class="hob-ico" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.3 5H6.7a4 4 0 0 0-3.9 3.1l-1.6 7.2a2.5 2.5 0 0 0 4.4 2.3L7 16h10l1.4 1.6a2.5 2.5 0 0 0 4.4-2.3l-1.6-7.2A4 4 0 0 0 17.3 5z"/><path d="M6 11h4M8 9v4"/><circle cx="15" cy="10.5" r=".6"/><circle cx="17.5" cy="12.5" r=".6"/></svg>
+      <h3 data-i18n="life.game.h3">Videojuegos</h3>
+      <p data-i18n="life.game.p">Mi forma de desconectar y recargar después de un día de código.</p>
+    </article>
+    <article class="hob">
+      <svg class="hob-ico" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/></svg>
+      <h3 data-i18n="life.gym.h3">Gym</h3>
+      <p data-i18n="life.gym.p">Voy con frecuencia para no quedarme sentado todo el día. Abierto a cualquier gym bro.</p>
+    </article>
+    <article class="hob">
+      <svg class="hob-ico" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v18M4.5 3v5a2.5 2.5 0 0 0 5 0V3M17 21V3c-2.5 1.5-3.5 4.5-3.5 8H17"/></svg>
+      <h3 data-i18n="life.eat.h3">Salir a comer</h3>
+      <p data-i18n="life.eat.p">En vez de invitarme una cerveza, invítame a un asado.</p>
+    </article>
+    <article class="hob plans">
+      <h3 data-i18n="life.plans.h3">Abierto a cualquier plan</h3>
+      <p data-i18n="life.plans.p">Si es salir y pasarla bien, cuenta conmigo.</p>
+      <div class="chips mono"><span data-i18n="life.plans.c1">hiking</span><span data-i18n="life.plans.c2">bolos</span><span data-i18n="life.plans.c3">y lo que se arme</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos" class="section">
+  <div class="head">
+    <div>
+      <p class="mono kicker" data-i18n="proj.kicker">03 / Proyectos</p>
+      <h2 class="big" data-i18n="proj.h2">Cosas que he <em>construido</em></h2>
+    </div>
+    <a class="btn btn-ghost sm" href="https://github.com/JhonEdisonPinto?tab=repositories" target="_blank" rel="noopener"><span data-i18n="proj.all">Ver todo en GitHub</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+  </div>
+
+  <!-- Destacado 1: Colombia 5.0 -->
+  <article class="feature">
+    <div class="media">
+      <img src="assets/colombia-5-0-escenario.jpg" data-i18n-alt="f1.alt" alt="Jhon Edison y su equipo en el escenario de Colombia 5.0 recibiendo el reconocimiento" width="480" height="637" loading="lazy">
+      <img class="cert" src="assets/colombia-5-0-certificado.jpg" data-i18n-alt="f1.cert" alt="Certificado de segundo puesto de la hackathon Colombia 5.0, expedido el 25 de marzo de 2026" width="800" height="609" loading="lazy">
+    </div>
+    <div class="feature-body">
+      <span class="tag-pop" data-i18n="f1.tag">2.º PUESTO · COLOMBIA 5.0</span>
+      <span class="mono muted">JhonEdisonPinto/MedcityHackathon</span>
+      <h3>Medcity Hackathon</h3>
+      <p data-i18n="f1.p">Análisis de datos geoespaciales y un dashboard interactivo, junto a un asistente LangGraph respaldado por un índice vectorial en Pinecone. Con él ganamos el segundo puesto de la hackathon de Colombia 5.0 (certificado del 25 de marzo de 2026).</p>
+      <div class="chips mono"><span>Python</span><span>Streamlit</span><span>GeoPandas</span><span>LangGraph</span><span>Pinecone</span></div>
+      <div class="row"><a class="btn btn-light" href="https://github.com/JhonEdisonPinto/MedcityHackathon" target="_blank" rel="noopener" data-i18n="src">Código fuente</a></div>
+    </div>
+  </article>
+
+  <!-- Destacado 2: MinTIC -->
+  <article class="feature flip">
+    <div class="media single">
+      <img src="assets/mintic-bogota.jpg" data-i18n-alt="f2.alt" alt="Jhon Edison con su equipo y funcionarios de MinTIC en Bogotá, sosteniendo un diploma y un reconocimiento" width="1280" height="960" loading="lazy">
+    </div>
+    <div class="feature-body">
+      <span class="tag-pop" data-i18n="f2.tag">2.º PUESTO · MINTIC BOGOTÁ</span>
+      <span class="mono muted">JhonEdisonPinto/MinTic-proyecto</span>
+      <h3 data-i18n="f2.h3">Siniestros viales en Palmira</h3>
+      <p data-i18n="f2.p">App web que explora más de 2.800 registros de siniestros viales en Palmira, para aportar a su reducción: combina OCR de la ley de tránsito, estadística y respuestas con Gemini. Nos premiaron con el segundo puesto en Bogotá.</p>
+      <div class="chips mono"><span>Python</span><span>Streamlit</span><span>Gemini API</span><span>OCR</span></div>
+      <div class="row"><a class="btn btn-light" href="https://github.com/JhonEdisonPinto/MinTic-proyecto" target="_blank" rel="noopener" data-i18n="src">Código fuente</a></div>
+    </div>
+  </article>
+
+  <div class="cards">
+    <article class="card wide">
+      <p class="mono muted repo"><span>Juanpa0128j/backend_pae_account_multiagent_system</span> · <span data-i18n="c0.team">en equipo</span></p>
+      <h3 data-i18n="c0.h3">Sistema multiagente de contabilidad</h3>
+      <p data-i18n="c0.p">Backend en FastAPI con un pipeline multiagente (LangGraph) que automatiza la ingesta de documentos, la clasificación contable y la validación tributaria para empresas colombianas. Usa RAG híbrido (búsqueda de texto + vectores con reranking) sobre una base de 107 documentos normativos (PUC, Estatuto Tributario y Ley 43/1990), genera borradores de declaraciones (IVA, retefuente, renta) y deja una traza en español de cada paso para el contador. Proyecto hecho con amigos.</p>
+      <div class="chips mono"><span>Python</span><span>FastAPI</span><span>LangGraph</span><span>Supabase pgvector</span><span data-i18n="c0.chip">RAG híbrido</span></div>
+      <a class="more" href="https://github.com/Juanpa0128j/backend_pae_account_multiagent_system" target="_blank" rel="noopener" data-i18n="gh.view">Ver en GitHub →</a>
+    </article>
+    <article class="card">
+      <p class="mono muted repo">JhonEdisonPinto/Agentic-AI-practice</p>
+      <h3 data-i18n="c1.h3">RAG de normativa laboral</h3>
+      <p data-i18n="c1.p">RAG conversacional sobre 74 documentos de normativa laboral colombiana. Un pipeline LangGraph de 5 nodos clasifica, usa herramientas (p. ej. cesantías), recupera, responde y verifica.</p>
+      <div class="chips mono"><span>Python</span><span>LangGraph</span><span>ChromaDB</span><span>Gemini API</span></div>
+      <a class="more" href="https://github.com/JhonEdisonPinto/Agentic-AI-practice" target="_blank" rel="noopener" data-i18n="gh.view">Ver en GitHub →</a>
+    </article>
+    <article class="card">
+      <p class="mono muted repo">JhonEdisonPinto/SoliCare</p>
+      <h3>SoliCare</h3>
+      <p data-i18n="c2.p">Teleasistencia IoT para adultos mayores que viven solos: recibe señales de un ESP32, guarda el historial y avisa a la red de contactos ante una caída u otro evento de riesgo.</p>
+      <div class="chips mono"><span>TypeScript</span><span>ESP32</span><span>PostgreSQL</span><span>Vercel</span></div>
+      <a class="more" href="https://github.com/JhonEdisonPinto/SoliCare" target="_blank" rel="noopener" data-i18n="gh.view">Ver en GitHub →</a>
+    </article>
+    <article class="card">
+      <p class="mono muted repo" data-i18n="c3.repo">Reto ASOCIO 2025</p>
+      <h3 data-i18n="c3.h3">Optimizador de puestos</h3>
+      <p data-i18n="c3.p">Un modelo MILP que asigna empleados a puestos en oficinas híbridas, balanceando preferencias, días de equipo y uso del espacio. Entrada en equipo al reto ASOCIO 2025.</p>
+      <div class="chips mono"><span>Python</span><span>Pyomo / MILP</span></div>
+      <a class="more" href="https://github.com/SamuelOrtizT/Challenge_ASOCIO25-optimizadores-SJS" target="_blank" rel="noopener" data-i18n="gh.view">Ver en GitHub →</a>
+    </article>
+    <article class="card">
+      <p class="mono muted repo" data-i18n="c4.repo">Servicios en la Nube</p>
+      <h3 data-i18n="c4.h3">Intranet NexaCloud</h3>
+      <p data-i18n="c4.p">Intranet corporativa en Next.js desplegada en AWS, con PostgreSQL, balanceador de carga, pruebas de estrés y gráfica de CPU en vivo.</p>
+      <div class="chips mono"><span>Next.js</span><span>AWS</span><span>PostgreSQL</span></div>
+    </article>
+    <article class="card">
+      <p class="mono muted repo" data-i18n="c5.repo">Analítica descriptiva</p>
+      <h3 data-i18n="c5.h3">13 laboratorios de datos</h3>
+      <p data-i18n="c5.p">Ingesta de texto, validación y limpieza, k-anonimato, SQL con SQLite, cohortes de clientes y tiempos de respuesta de PQRS.</p>
+      <div class="chips mono"><span>Python</span><span>Pandas</span><span>SQLite</span></div>
+    </article>
+    <article class="card">
+      <p class="mono muted repo">JhonEdisonPinto/UAO-proyect</p>
+      <h3>UAOmillonario</h3>
+      <p data-i18n="c6.p">Un «¿Quién quiere ser millonario?» para exponer una materia: comodines, puntos seguros y explicación didáctica en cada pregunta. El progreso vive en el navegador.</p>
+      <div class="chips mono"><span>JavaScript</span></div>
+      <a class="more" href="https://github.com/JhonEdisonPinto/UAO-proyect" target="_blank" rel="noopener" data-i18n="gh.view">Ver en GitHub →</a>
+    </article>
+  </div>
+</section>
+
+<!-- TRAYECTORIA -->
+<section id="trayectoria" class="section">
+  <div class="head col">
+    <p class="mono kicker" data-i18n="path.kicker">04 / Trayectoria</p>
+    <h2 class="big" data-i18n="path.h2">Mi historial de <em>commits</em></h2>
+  </div>
+
+  <ol class="timeline">
+    <li class="future">
+      <span class="node" aria-hidden="true"></span>
+      <article class="card-t">
+        <div class="meta mono"><span class="tag-dash" data-i18n="t5.tag">PRÓXIMO</span><span class="date" data-i18n="t5.date">2027</span></div>
+        <h3 data-i18n="t5.h3">Ingeniero de Sistemas <span class="soft">· UNAL Medellín</span></h3>
+        <p data-i18n="t5.p">Sigo estudiando en la Universidad Nacional de Colombia, sede Medellín, y me gradúo en 2027.</p>
+      </article>
+    </li>
+    <li>
+      <span class="node head-node" aria-hidden="true"></span>
+      <article class="card-t">
+        <div class="meta mono"><span class="tag-pop sm">HEAD</span><span class="muted" data-i18n="t0.meta">en curso</span><span class="date" data-i18n="t0.date">Actualidad</span></div>
+        <h3>ReshapeX <span class="soft" data-i18n="t0.sub">· AI Developer Engineer</span></h3>
+        <ul data-i18n="t0.ul">
+          <li>Backend y frontend: APIs, paquetes e ingeniería inversa.</li>
+          <li>Agentes de IA agénticos.</li>
+          <li>Grafos de conocimiento: modelado, consultas Cypher y Neo4j Aura.</li>
+          <li>Bases de datos; el RAG, como parte de la base de conocimientos.</li>
+        </ul>
+        <div class="chips mono"><span>LangGraph</span><span>Neo4j Aura</span><span>Cypher</span><span>FastAPI</span><span>TypeScript</span><span>PostgreSQL</span></div>
+      </article>
+    </li>
+    <li>
+      <span class="node" aria-hidden="true"></span>
+      <article class="card-t">
+        <div class="meta mono"><span class="muted" data-i18n="t1.meta">artículo 2 de 3</span><span class="date" data-i18n="t1.date">23 oct 2026</span></div>
+        <h3>Knowledge Construction System <span class="soft">· ReshapeX Engineering</span></h3>
+        <p data-i18n="t1.p">Coautor. De relaciones inferidas a un grafo duradero: construir una vez, con una persona en el ciclo y con trazabilidad de cada dato.</p>
+        <a class="more" href="https://www.reshapex.com/es/engineering/knowledge-construction-system" target="_blank" rel="noopener" data-i18n="read">Leer artículo →</a>
+      </article>
+    </li>
+    <li>
+      <span class="node" aria-hidden="true"></span>
+      <article class="card-t">
+        <div class="meta mono"><span class="muted" data-i18n="t2.meta">artículo 1 de 3</span><span class="date" data-i18n="t2.date">25 jun 2026</span></div>
+        <h3 data-i18n="t2.h3">El arnés es la arquitectura <span class="soft">· ReshapeX Engineering</span></h3>
+        <p data-i18n="t2.p">Coautor. Cómo se reconstruyeron agentes de IA industrial desde cero: el cuello de botella no es el modelo, sino el sistema que lo rodea.</p>
+        <a class="more" href="https://www.reshapex.com/es/engineering/harness-is-the-architecture" target="_blank" rel="noopener" data-i18n="read">Leer artículo →</a>
+      </article>
+    </li>
+    <li>
+      <span class="node" aria-hidden="true"></span>
+      <article class="card-t">
+        <div class="meta mono"><span class="muted" data-i18n="award">reconocimiento</span><span class="date" data-i18n="t3.date">25 mar 2026</span></div>
+        <h3 data-i18n="t3.h3">2.º puesto en la Hackathon <span class="soft">· Colombia 5.0</span></h3>
+        <p data-i18n="t3.p">Reconocimiento a la innovación por el proyecto Medcity: datos geoespaciales, dashboard y asistente con LangGraph.</p>
+      </article>
+    </li>
+    <li>
+      <span class="node" aria-hidden="true"></span>
+      <article class="card-t">
+        <div class="meta mono"><span class="muted" data-i18n="award">reconocimiento</span><span class="date">2026</span></div>
+        <h3 data-i18n="t4.h3">2.º puesto <span class="soft">· MinTIC, Bogotá</span></h3>
+        <p data-i18n="t4.p">Analítica de datos para contribuir a la reducción de siniestros viales en Palmira.</p>
+      </article>
+    </li>
+    <li class="init">
+      <span class="node sq" aria-hidden="true"></span>
+      <p class="mono"><span class="a">git init</span> <span data-i18n="init">— Ingeniería de Sistemas, UNAL Medellín</span></p>
+    </li>
+  </ol>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="panel violet">
+  <div class="panel-in contact">
+    <div class="contact-text">
+      <p class="mono pill" data-i18n="ct.kicker">05 / Contacto</p>
+      <h2 data-i18n="ct.h2">¿Construimos algo <em>juntos?</em></h2>
+      <p class="lead2" data-i18n="ct.lead">Estoy abierto a oportunidades y colaboraciones: software, grafos y bases de datos, aplicaciones con LLMs y machine learning. Cuéntame tu idea.</p>
+      <a class="mail mono" href="mailto:jhone2381@gmail.com">jhone2381@gmail.com</a>
+      <div class="row">
+        <a class="btn btn-pop" href="https://github.com/JhonEdisonPinto" target="_blank" rel="noopener">GitHub
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-white" href="https://www.linkedin.com/in/jhon-edison-pinto-b16330394/" target="_blank" rel="noopener">LinkedIn
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      </div>
+    </div>
+    <form class="form" id="form">
+      <h3 data-i18n="form.h3">Envíame un mensaje</h3>
+      <label><span data-i18n="form.name">Tu nombre</span>
+        <input type="text" name="nombre" data-i18n-placeholder="form.nameph" placeholder="¿Cómo te llamas?" required></label>
+      <label><span data-i18n="form.mail">Tu correo</span>
+        <input type="email" name="correo" placeholder="nombre@correo.com" required></label>
+      <label><span data-i18n="form.msg">Cuéntame tu idea</span>
+        <textarea name="mensaje" rows="4" data-i18n-placeholder="form.msgph" placeholder="Un proyecto, una oferta o solo un saludo" required></textarea></label>
+      <button type="submit" data-i18n="form.send">Enviar mensaje</button>
+      <p class="note" data-i18n="form.note">Se abrirá tu aplicación de correo con el mensaje listo para enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot mono">
+  <span data-i18n="foot.l">© 2026 Jhon Edison Pinto · Hecho con mucho morado</span>
+  <a href="#inicio" data-i18n="foot.up">Volver arriba ↑</a>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
