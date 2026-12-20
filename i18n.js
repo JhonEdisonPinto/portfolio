@@ -17,12 +17,12 @@ window.EN = {
   'hero.cta': 'See my projects',
   'hero.hint': '↓ scroll to get to know me',
   'hero.badge': 'GRAPHS · APIS · AGENTS · AI · ',
-  'hero.code': '<span class="muted">// who is behind the code</span>\n<span class="a">const</span> me = {\n  name: <span class="s">"Jhon Edison Pinto"</span>,\n  role: <span class="s">"AI Developer Engineer"</span>,\n  base: <span class="s">"Medellín, Colombia"</span>,\n  stack: [<span class="s">"Python"</span>, <span class="s">"TypeScript"</span>],\n  graphs: <span class="s">"Neo4j · Cypher"</span>,\n  degree: <span class="s">"UNAL · 2027"</span>,\n  awards: <span class="a">2</span>,\n};<span class="cur"></span>',
+  'hero.code': '<span class="muted">// who is behind the code</span>\n<span class="a">const</span> me = {\n  name: <span class="s">"Jhon Edison Pinto"</span>,\n  role: <span class="s">"AI Developer Engineer"</span>,\n  base: <span class="s">"Medellín, Colombia"</span>,\n  stack: [<span class="s">"Python"</span>, <span class="s">"TypeScript"</span>],\n  graphs: <span class="s">"Neo4j · Cypher"</span>,\n  degree: <span class="s">"UNAL · 2027"</span>,\n  podiums: <span class="s">"2 of 2 contests"</span>,\n};<span class="cur"></span>',
 
   'stack.label': 'my stack →',
 
   'about.alt': 'Portrait of Jhon Edison Pinto smiling, wearing glasses and a white shirt, in a garden',
-  'about.sticker': '2nd place in<br>hackathons',
+  'about.sticker': 'contests,<br>both on the podium',
   'about.kicker': '01 / About me',
   'about.h2': 'I like turning real problems into systems that <em>reason.</em>',
   'about.p1': 'I\'m studying Systems Engineering at the Universidad Nacional de Colombia in Medellín and I graduate in 2027. I have a growth mindset: I want to keep improving both technically and personally. I work well in a team, communicate clearly and learn fast whenever a new technology shows up.',
